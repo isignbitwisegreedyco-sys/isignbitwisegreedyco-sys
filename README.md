@@ -1,7 +1,7 @@
 ## Hi, I'm Ankush Kushwaha 👋
 
 **SDE & Front-End Developer** | **React.js • TypeScript • JavaScript (ES6+) • HTML5 • CSS3**  
-MCA (Computer Software Engineering, 8.0 CGPA) — Uttaranchal University | Based in Noida, India
+MCA (Computer Software Engineering — Uttaranchal University | Based in Noida, India
 
 I build fast, responsive, component-driven web applications with clean UI architecture and zero-latency client-side interactions. Currently open to **Software Development Engineer (SDE)**, **Front-End / React Developer**, and **Engineering Internship** roles.
 
