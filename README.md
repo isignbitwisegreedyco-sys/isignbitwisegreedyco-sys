@@ -41,6 +41,6 @@ I build fast, responsive, component-driven web applications with clean UI archit
 ---
 
 ### Connect
-- **Portfolio:** (https://isignbitwisegreedyco-sys.github.io/Numerica-calc/portfolio/)
-- **LinkedIn:** (https://www.linkedin.com/in/ankushkushwaha-binarylab/)
+- **Portfolio:** [isignbitwisegreedyco-sys.github.io/portfolio](https://isignbitwisegreedyco-sys.github.io/portfolio/)
+- **LinkedIn:** [linkedin.com/in/ankushkushwaha-binarylab](https://www.linkedin.com/in/ankushkushwaha-binarylab/)
 - **Email:** isignbitwisegreedy.co@gmail.com
