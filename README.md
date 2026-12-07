@@ -11,7 +11,7 @@ I build fast, responsive, component-driven web applications with clean UI archit
 
 #### 1. [Cloud Sound Studio](https://github.com/isignbitwisegreedyco-sys/Cloud-sound-studio)
 - **Tech Used:** React.js, TypeScript, JavaScript (ES6+), Web Audio APIs, HTML5, CSS3
-- **How the Logic Works:** Uses component-driven state management for real-time track search, custom playlists, favorites, and queue controls. Synthesizes stereo WAV demo tracks directly in the browser via Web Audio APIs and PCM buffer generation for zero-latency offline playback without external audio dependencies.
+- **How it Works:** Uses component-driven state management for real-time track search, custom playlists, favorites, and queue controls. Synthesizes stereo WAV demo tracks directly in the browser via Web Audio APIs and PCM buffer generation for zero-latency offline playback without external audio dependencies.
 
 #### 2. [Numerica Calc](https://github.com/isignbitwisegreedyco-sys/Numerica-calc)
 - **Tech Used:** JavaScript (ES6+), HTML5, CSS3, Responsive Web Design
